@@ -1,0 +1,27 @@
+# Mapping for one supplier's feed. Column names on the right are the supplier's headers.
+supplier = "Ridgeline Outdoor Distribution"
+sku_prefix = "RL-"  # supplier SKU TRK-2201 is RL-TRK-2201 in Shopify
+
+[columns]
+sku = "Item Number"
+quantity = "Qty Avail"
+cost = "Dealer Cost"
+map = "MAP"
+category = "Category"
+discontinued = "Status"
+
+[pricing]
+markup = 2.0      # default: price = cost x 2.0
+rounding = 0.99   # then round up to the next .99; MAP is always the floor
+
+[[pricing.rules]]  # first matching rule wins
+category = "Shelter"
+markup = 2.2
+
+[[pricing.rules]]
+max_cost = 10     # cheap accessories carry a higher markup
+markup = 2.5
+
+[stock]
+buffer = 2        # hold back 2 units to avoid overselling between syncs
+discontinued_values = ["Discontinued", "DISC"]

@@ -1,0 +1,135 @@
+{
+  "location_id": "gid://shopify/Location/71234567890",
+  "variants": [
+    {
+      "id": "gid://shopify/ProductVariant/44100000000",
+      "product_id": "gid://shopify/Product/8012345600000",
+      "title": "Trekking Pole Pair - Aluminum",
+      "sku": "RL-TRK-2201",
+      "price": "39.99",
+      "cost": "18.40",
+      "inventory_item_id": "gid://shopify/InventoryItem/46200000000",
+      "available": 40
+    },
+    {
+      "id": "gid://shopify/ProductVariant/44100000001",
+      "product_id": "gid://shopify/Product/8012345600001",
+      "title": "Trekking Pole Pair - Carbon",
+      "sku": "RL-TRK-2202",
+      "price": "89.95",
+      "cost": "41.75",
+      "inventory_item_id": "gid://shopify/InventoryItem/46200000001",
+      "available": 10
+    },
+    {
+      "id": "gid://shopify/ProductVariant/44100000002",
+      "product_id": "gid://shopify/Product/8012345600002",
+      "title": "Headlamp 350 - Default",
+      "sku": "RL-HDL-310",
+      "price": "24.99",
+      "cost": "11.20",
+      "inventory_item_id": "gid://shopify/InventoryItem/46200000002",
+      "available": 6
+    },
+    {
+      "id": "gid://shopify/ProductVariant/44100000003",
+      "product_id": "gid://shopify/Product/8012345600003",
+      "title": "Headlamp 600 Rechargeable - Default",
+      "sku": "RL-HDL-315",
+      "price": "44.99",
+      "cost": "19.85",
+      "inventory_item_id": "gid://shopify/InventoryItem/46200000003",
+      "available": 25
+    },
+    {
+      "id": "gid://shopify/ProductVariant/44100000004",
+      "product_id": "gid://shopify/Product/8012345600004",
+      "title": "Insulated Bottle 750ml - Black",
+      "sku": "RL-BTL-750-BLK",
+      "price": "19.99",
+      "cost": "7.60",
+      "inventory_item_id": "gid://shopify/InventoryItem/46200000004",
+      "available": 138
+    },
+    {
+      "id": "gid://shopify/ProductVariant/44100000005",
+      "product_id": "gid://shopify/Product/8012345600004",
+      "title": "Insulated Bottle 750ml - Sage",
+      "sku": "RL-BTL-750-SGE",
+      "price": "19.99",
+      "cost": "7.60",
+      "inventory_item_id": "gid://shopify/InventoryItem/46200000005",
+      "available": 12
+    },
+    {
+      "id": "gid://shopify/ProductVariant/44100000006",
+      "product_id": "gid://shopify/Product/8012345600006",
+      "title": "Insulated Bottle 1L - Black",
+      "sku": "RL-BTL-1000-BLK",
+      "price": "24.99",
+      "cost": "9.90",
+      "inventory_item_id": "gid://shopify/InventoryItem/46200000006",
+      "available": 64
+    },
+    {
+      "id": "gid://shopify/ProductVariant/44100000007",
+      "product_id": "gid://shopify/Product/8012345600007",
+      "title": "Sleeping Bag 0C - Regular",
+      "sku": "RL-SLP-0C-REG",
+      "price": "159.00",
+      "cost": "64.00",
+      "inventory_item_id": "gid://shopify/InventoryItem/46200000007",
+      "available": 7
+    },
+    {
+      "id": "gid://shopify/ProductVariant/44100000008",
+      "product_id": "gid://shopify/Product/8012345600007",
+      "title": "Sleeping Bag 0C - Long",
+      "sku": "RL-SLP-0C-LNG",
+      "price": "169.00",
+      "cost": "68.00",
+      "inventory_item_id": "gid://shopify/InventoryItem/46200000008",
+      "available": 3
+    },
+    {
+      "id": "gid://shopify/ProductVariant/44100000009",
+      "product_id": "gid://shopify/Product/8012345600009",
+      "title": "Canister Stove Ultralight - Default",
+      "sku": "RL-STV-CAN",
+      "price": "32.99",
+      "cost": "15.60",
+      "inventory_item_id": "gid://shopify/InventoryItem/46200000009",
+      "available": 14
+    },
+    {
+      "id": "gid://shopify/ProductVariant/44100000010",
+      "product_id": "gid://shopify/Product/8012345600010",
+      "title": "Squeeze Water Filter - Default",
+      "sku": "RL-FLT-SQZ",
+      "price": "34.95",
+      "cost": "14.25",
+      "inventory_item_id": "gid://shopify/InventoryItem/46200000010",
+      "available": 83
+    },
+    {
+      "id": "gid://shopify/ProductVariant/44100000011",
+      "product_id": "gid://shopify/Product/8012345600011",
+      "title": "Titanium Camp Mug - Default",
+      "sku": "RL-CMP-MUG",
+      "price": "27.99",
+      "cost": "11.00",
+      "inventory_item_id": "gid://shopify/InventoryItem/46200000011",
+      "available": 22
+    },
+    {
+      "id": "gid://shopify/ProductVariant/44100000012",
+      "product_id": "gid://shopify/Product/8012345600012",
+      "title": "Gift Card - $50",
+      "sku": "GFT-CARD",
+      "price": "50.00",
+      "cost": null,
+      "inventory_item_id": "gid://shopify/InventoryItem/46200000012",
+      "available": null
+    }
+  ]
+}
